@@ -1,0 +1,148 @@
+import type { Compound } from '@/types';
+
+export const compounds: Compound[] = [
+  {
+    formula: 'H2O',
+    name: 'Water',
+    description: 'Water is the most essential compound for life on Earth. It covers about 71% of the planet\'s surface and is vital for all known forms of life. Each water molecule consists of two hydrogen atoms bonded to one oxygen atom in a bent molecular geometry with a bond angle of approximately 104.5 degrees.',
+    elements: ['H', 'O'],
+    bondType: 'Polar Covalent',
+    molecularWeight: 18.015,
+    uses: ['Drinking', 'Agriculture', 'Industrial processes', 'Power generation', 'Scientific research'],
+    funFact: 'Water is the only substance that exists naturally in all three states (solid, liquid, gas) on Earth\'s surface!',
+    structure: 'bent',
+  },
+  {
+    formula: 'CO2',
+    name: 'Carbon Dioxide',
+    description: 'Carbon dioxide is a colorless, odorless gas that is essential for photosynthesis in plants. It consists of one carbon atom double-bonded to two oxygen atoms in a linear arrangement. CO2 plays a critical role in Earth\'s carbon cycle and is a significant greenhouse gas.',
+    elements: ['C', 'O'],
+    bondType: 'Polar Covalent',
+    molecularWeight: 44.010,
+    uses: ['Carbonated beverages', 'Fire extinguishers', 'Refrigeration', 'Photosynthesis', 'Enhanced oil recovery'],
+    funFact: 'Dry ice is solid CO2 at -78.5 degrees Celsius and sublimates directly from solid to gas!',
+    structure: 'linear',
+  },
+  {
+    formula: 'NaCl',
+    name: 'Sodium Chloride',
+    description: 'Common table salt, sodium chloride is an ionic compound formed by the electrostatic attraction between positively charged sodium ions and negatively charged chloride ions. It crystallizes in a cubic structure and is essential for human and animal life.',
+    elements: ['Na', 'Cl'],
+    bondType: 'Ionic',
+    molecularWeight: 58.440,
+    uses: ['Food seasoning', 'Food preservation', 'Water softening', 'Chemical production', 'De-icing roads'],
+    funFact: 'Salt was so valuable in ancient times that Roman soldiers were sometimes paid in salt, giving us the word "salary"!',
+    structure: 'other',
+  },
+  {
+    formula: 'CH4',
+    name: 'Methane',
+    description: 'Methane is the simplest hydrocarbon and the main component of natural gas. It consists of one carbon atom bonded to four hydrogen atoms in a perfect tetrahedral geometry. It is a potent greenhouse gas and an important fuel source.',
+    elements: ['C', 'H'],
+    bondType: 'Nonpolar Covalent',
+    molecularWeight: 16.043,
+    uses: ['Fuel for heating', 'Electricity generation', 'Industrial feedstock', 'Rocket fuel', 'Vehicle fuel'],
+    funFact: 'Methane is produced by the digestive systems of cows and is a major contributor to agricultural greenhouse gas emissions!',
+    structure: 'tetrahedral',
+  },
+  {
+    formula: 'NH3',
+    name: 'Ammonia',
+    description: 'Ammonia is a colorless gas with a pungent odor. It consists of one nitrogen atom bonded to three hydrogen atoms in a trigonal pyramidal shape. Ammonia is one of the most widely produced chemicals in the world and is essential for fertilizer production.',
+    elements: ['N', 'H'],
+    bondType: 'Polar Covalent',
+    molecularWeight: 17.031,
+    uses: ['Fertilizer production', 'Refrigeration', 'Cleaning products', 'Textile manufacturing', 'Water treatment'],
+    funFact: 'Ammonia was the first complex molecule detected in interstellar space in 1968!',
+    structure: 'trigonal-planar',
+  },
+  {
+    formula: 'C6H12O6',
+    name: 'Glucose',
+    description: 'Glucose is a simple sugar and the primary source of energy for living organisms. It is a monosaccharide with the chemical formula C6H12O6. Plants produce glucose during photosynthesis, and animals break it down during cellular respiration.',
+    elements: ['C', 'H', 'O'],
+    bondType: 'Covalent',
+    molecularWeight: 180.156,
+    uses: ['Cellular energy source', 'Food industry', 'Medical applications', 'Fermentation', 'Pharmaceutical production'],
+    funFact: 'The human brain consumes about 120 grams of glucose per day, representing about 60% of the body\'s glucose utilization at rest!',
+    structure: 'other',
+  },
+  {
+    formula: 'C2H6O',
+    name: 'Ethanol',
+    description: 'Ethanol, also known as ethyl alcohol, is a volatile, flammable, colorless liquid. It is the alcohol found in alcoholic beverages and is used as a fuel and solvent. Ethanol has a hydroxyl group (-OH) attached to a two-carbon chain.',
+    elements: ['C', 'H', 'O'],
+    bondType: 'Polar Covalent',
+    molecularWeight: 46.068,
+    uses: ['Alcoholic beverages', 'Fuel additive', 'Solvent', 'Antiseptic', 'Perfumes'],
+    funFact: 'Ethanol is the oldest recreational drug used by humans, with evidence of beer production dating back to 7000 BC!',
+    structure: 'other',
+  },
+  {
+    formula: 'HCl',
+    name: 'Hydrogen Chloride',
+    description: 'Hydrogen chloride is a colorless gas that forms hydrochloric acid when dissolved in water. It consists of one hydrogen atom covalently bonded to one chlorine atom. HCl is one of the most important acids in chemistry and industry.',
+    elements: ['H', 'Cl'],
+    bondType: 'Polar Covalent',
+    molecularWeight: 36.461,
+    uses: ['Steel production', 'Food processing', 'Oil well acidizing', 'Chemical synthesis', 'pH control'],
+    funFact: 'The human stomach produces about 2-3 liters of hydrochloric acid per day to aid in digestion!',
+    structure: 'linear',
+  },
+  {
+    formula: 'CaCO3',
+    name: 'Calcium Carbonate',
+    description: 'Calcium carbonate is a common substance found in rocks and is the main component of shells, snails, and pearls. It is an ionic compound consisting of calcium cations and carbonate anions. It is the active ingredient in agricultural lime.',
+    elements: ['Ca', 'C', 'O'],
+    bondType: 'Ionic/Covalent',
+    molecularWeight: 100.087,
+    uses: ['Cement and mortar', 'Antacid', 'Dietary supplement', 'Chalk production', 'Agricultural lime'],
+    funFact: 'The White Cliffs of Dover and the Great Pyramid of Giza are both made primarily of calcium carbonate!',
+    structure: 'other',
+  },
+  {
+    formula: 'Fe2O3',
+    name: 'Iron(III) Oxide',
+    description: 'Iron(III) oxide, also known as rust, is the most common form of iron oxide. It is a reddish-brown solid that forms when iron reacts with oxygen in the presence of water. It is an important iron ore and is used as a pigment.',
+    elements: ['Fe', 'O'],
+    bondType: 'Ionic',
+    molecularWeight: 159.687,
+    uses: ['Iron production', 'Pigments', 'Polishing compounds', 'Catalysts', 'Magnetic recording media'],
+    funFact: 'Mars appears red because its surface is covered in iron(III) oxide dust, giving it the nickname "The Red Planet"!',
+    structure: 'other',
+  },
+  {
+    formula: 'O3',
+    name: 'Ozone',
+    description: 'Ozone is an allotrope of oxygen consisting of three oxygen atoms. It is a pale blue gas with a pungent odor. The ozone layer in Earth\'s stratosphere absorbs most of the Sun\'s ultraviolet radiation, protecting life on Earth.',
+    elements: ['O'],
+    bondType: 'Covalent',
+    molecularWeight: 47.998,
+    uses: ['Water purification', 'Air purification', 'Food preservation', 'Medical applications', 'Industrial oxidation'],
+    funFact: 'The word "ozone" comes from the Greek word "ozein" meaning "to smell" because of its distinct sharp odor!',
+    structure: 'bent',
+  },
+  {
+    formula: 'SO2',
+    name: 'Sulfur Dioxide',
+    description: 'Sulfur dioxide is a toxic gas with a sharp, irritating odor. It is produced by volcanoes and by burning fossil fuels containing sulfur. SO2 is an important industrial chemical used primarily in producing sulfuric acid.',
+    elements: ['S', 'O'],
+    bondType: 'Polar Covalent',
+    molecularWeight: 64.066,
+    uses: ['Sulfuric acid production', 'Food preservative', 'Wine making', 'Refrigerant', 'Bleaching agent'],
+    funFact: 'Sulfur dioxide is responsible for the smell of burnt matches!',
+    structure: 'bent',
+  },
+];
+
+export const findCompound = (formula: string): Compound | undefined => {
+  return compounds.find(c => c.formula === formula);
+};
+
+export const findCompoundByElements = (elementSymbols: string[]): Compound | undefined => {
+  const sortedInput = [...elementSymbols].sort().join(',');
+  return compounds.find(c => {
+    const sortedCompound = [...c.elements].sort().join(',');
+    return sortedCompound === sortedInput;
+  });
+};
